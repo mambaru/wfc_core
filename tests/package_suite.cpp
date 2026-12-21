@@ -27,6 +27,7 @@ UNIT(init, "")
   t << message("Listening...");
   td.global()->idle.insert( []() noexcept ->bool{ return true;});
   td.global()->io_context.run_for( std::chrono::seconds(1) );
+  td.stop();
 #endif
 
 }
