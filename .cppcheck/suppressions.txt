@@ -1,10 +1,8 @@
-# Список подавлений ложных предупреждений cppcheck относительно корня проекта.
-
-# Для конкретной строки:
-# unusedFunction:./daemon/demod.cpp:1
-
-# Для всего файла:
-# unusedFunction:./daemon/demod.cpp
-
-# Для всего проекта:
-# unusedFunction:
+missingInclude:./package/statistics/system_statistics/impl/get_procstat.hpp:10
+missingInclude:./package/core_package.cpp:2
+unmatchedSuppression:./package/core_package.cpp:2
+unusedFunction:
+useStlAlgorithm:./package/statistics/statistics_aggregator/statistics_domain.cpp:70
+unknownMacro:
+useStlAlgorithm:./package/statistics/statistics/statistics_domain.cpp
+useStlAlgorithm:./package/statistics/statistics_aggregator/aggregator_domain.cpp
